@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ziyi-hanzi"
-version = "0.1.0"
-description = "字易 · 漢字三層坐標系：格位（256 碼）、分野（78 部）、座標（四軸）"
+version = "0.2.0"
+description = "字易 · 漢字三層坐標系：格位（256 碼）、分野（78 部）、座標（四軸）｜15,039 字"
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "CC-BY-NC-SA-4.0" }
@@ -36,4 +36,4 @@ package-dir = { "" = "src" }
 where = ["src"]
 
 [tool.setuptools.package-data]
-ziyi = ["../../data/*.json", "../../data/*.jsonl"]
+ziyi = ["../../data/*.json", "../../data/*.jsonl", "../../data/*.db"]

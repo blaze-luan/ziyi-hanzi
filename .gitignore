@@ -7,3 +7,7 @@ dist/
 venv/
 .DS_Store
 *.log
+
+# 臨時備份與本地測試數據
+data_old_*/
+*.bak_*

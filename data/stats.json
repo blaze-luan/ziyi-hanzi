@@ -1,22 +1,42 @@
 {
-  "total_chars": 4456,
-  "in_meta": 4419,
-  "orphan_filled": 37,
+  "total_chars": 15039,
   "duzi": 546,
   "compose": 3873,
-  "with_grid": 526,
-  "with_radical": 3637,
+  "kind_unset": 10620,
+  "with_py": 15039,
+  "with_stroke": 15039,
+  "with_radical": 15039,
+  "with_benyi": 5738,
+  "with_shuowen": 11666,
+  "with_cangjie": 11570,
+  "with_grid": 12914,
   "with_axis": 96,
+  "with_pos": 526,
   "radicals": 78,
   "axis_entries": 96,
-  "concept_pos_entries": 533,
-  "char_bushou_entries": 3637,
+  "field_entries": 4218,
+  "pos_entries": 526,
+  "radical_entries": 15097,
+  "grid_codes": 164,
   "phase_dist": {
     "none": 31,
-    "生": 16,
+    "中": 4,
     "住": 12,
-    "異": 16,
     "滅": 17,
-    "中": 4
+    "生": 16,
+    "異": 16
+  },
+  "layer_dist": {
+    "none": 2619,
+    "地-体用层": 6523,
+    "地-应用层": 3102,
+    "天-规律层": 1327,
+    "天-认知层": 1468
+  },
+  "src_dist": {
+    "both": 3686,
+    "gb": 1392,
+    "gene": 9228,
+    "meta": 733
   }
 }

@@ -19,10 +19,11 @@ for ch in "子春不日":
     if not c:
         print(f"【{ch}】未收錄\n")
         continue
+    g = c.grid_pos()
     print(f"【{ch}】")
-    print(f"  格位　{c.grid() or '—'}")
-    print(f"  分野　{c.radical() or '—'}")
-    print(f"  座標　{c.axis or '—'}")
+    print(f"  格位　{g[0] if g else '—'}")
+    print(f"  分野　{'／'.join(c.radical() or []) or '—'}")
+    print(f"  座標　{'；'.join(str(a) for a in c.axis) or '—'}")
     print(f"  三層　{sum(c.layers().values())}/3\n")
 
 # 反查
