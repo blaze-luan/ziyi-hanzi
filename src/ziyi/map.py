@@ -88,9 +88,12 @@ class Char:
     grid_name: Optional[str] = None      # 格位名
 
     # 義
-    benyi: Optional[str] = None          # 本義
-    shuowen: Optional[str] = None        # 說文解字
-    defn: Optional[str] = None           # 釋義
+    benyi: Optional[str] = None          # 本義（系統義：本義＋引申的加工體）
+    benyi_sw: Optional[str] = None       # 本義（說文訓釋提煉）
+    shuowen: Optional[str] = None        # 說文解字原文
+    defn: Optional[str] = None           # 英文釋義（Unihan kDefinition）
+    mod_def: Optional[list] = None       # 現代漢語釋義 [{pos,def,py,ex}]
+    mod_def_src: Optional[str] = None    # moedict / moedict_s2t
 
     # 簡繁
     simp: Optional[str] = None
@@ -254,6 +257,9 @@ class HanziMap:
                 stroke=r["stroke"], stroke_src=r["stroke_src"], stroke_gene=r["stroke_gene"],
                 layer=r["layer"], cat=r["cat"], grid=r["grid"], grid_name=r["grid_name"],
                 benyi=r["benyi"], shuowen=r["shuowen"], defn=r["defn"],
+                benyi_sw=r["benyi_sw"] if "benyi_sw" in r.keys() else None,
+                mod_def=json.loads(r["mod_def"]) if ("mod_def" in r.keys() and r["mod_def"]) else None,
+                mod_def_src=r["mod_def_src"] if "mod_def_src" in r.keys() else None,
                 simp=r["simp"], trad=r["trad"], field_via=r["field_via"],
                 cj=r["cj"], cj_head=r["cj_head"], cj_class=r["cj_class"], fc=r["fc"],
                 rad=r["rad"], rad_key=r["rad_key"], rad_shape=r["rad_shape"],
@@ -278,6 +284,8 @@ class HanziMap:
                     stroke_gene=d.get("stroke_gene"), layer=d.get("layer"), cat=d.get("cat"),
                     grid=d.get("grid"), grid_name=d.get("grid_name"),
                     benyi=d.get("benyi"), shuowen=d.get("shuowen"), defn=d.get("defn"),
+                    benyi_sw=d.get("benyi_sw"), mod_def=d.get("mod_def"),
+                    mod_def_src=d.get("mod_def_src"),
                     simp=d.get("simp"), trad=d.get("trad"), field_via=d.get("field_via"),
                     cj=d.get("cj"), cj_head=d.get("cj_head"), cj_class=d.get("cj_class"),
                     fc=d.get("fc"), rad=d.get("rad"), rad_key=d.get("rad_key"),
@@ -370,10 +378,13 @@ class HanziMap:
         return [c.ch for c in self._chars.values() if c.src == src]
 
     def search(self, kw: str, limit: int = 200):
-        """在本義／說文／釋義／構意裡全文檢索（子串匹配）"""
+        """在本義／說文／釋義／構意／現代義裡全文檢索（子串匹配）"""
         out = []
         for c in self._chars.values():
-            for t in (c.benyi, c.shuowen, c.defn, c.gloss):
+            texts = [c.benyi, c.benyi_sw, c.shuowen, c.defn, c.gloss]
+            if c.mod_def:
+                texts.extend(x.get("def", "") for x in c.mod_def)
+            for t in texts:
                 if t and kw in t:
                     out.append(c.ch)
                     break
@@ -397,9 +408,9 @@ class HanziMap:
             return {}
         cnt = defaultdict(int)
         for c in self._chars.values():
-            for k in ("py", "stroke", "rad", "benyi", "shuowen", "defn", "cj",
-                      "cj_class", "fc", "kind", "liushu", "stage", "parts", "gloss",
-                      "layer", "cat", "grid", "hex"):
+            for k in ("py", "stroke", "rad", "benyi", "benyi_sw", "shuowen", "defn",
+                      "mod_def", "cj", "cj_class", "fc", "kind", "liushu", "stage",
+                      "parts", "gloss", "layer", "cat", "grid", "hex"):
                 if getattr(c, k):
                     cnt[k] += 1
             if c.rad_all:

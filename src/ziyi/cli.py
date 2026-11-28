@@ -9,7 +9,7 @@
     ziyi radical 木                某部首所有字
     ziyi field 水                  某個 78 部分野的所有字
     ziyi stroke 15 木              15 畫且屬木部的字
-    ziyi search 水                 本義／說文／釋義全文檢索
+    ziyi search 水                 系統義／說文／現代義全文檢索
     ziyi layer 天-規律層            某層所有字
     ziyi stats                     全局統計
     ziyi cov                       各字段覆蓋率
@@ -50,9 +50,17 @@ def _fmt_char(c):
         out.append("  分類　" + "　".join(x for x in (c.layer, c.cat) if x))
 
     if c.benyi:
-        out.append(f"  本義　{c.benyi}")
+        out.append(f"  系統義　{c.benyi}")
+    if c.benyi_sw:
+        out.append(f"  說文本義　{c.benyi_sw}")
+    if c.mod_def:
+        for i, sd in enumerate(c.mod_def):
+            pos = (sd.get("pos") or "").strip()
+            body = (sd.get("def") or "").strip()
+            line = f"{pos}·{body}" if pos else body
+            out.append(("  現代義　" if i == 0 else "　　　　　") + line)
     if c.defn and c.defn != c.benyi:
-        out.append(f"  釋義　{c.defn}")
+        out.append(f"  英文　{c.defn}")
     if c.shuowen:
         sw = c.shuowen if len(c.shuowen) <= 80 else c.shuowen[:80] + "…"
         out.append(f"  說文　{sw}")
