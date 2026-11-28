@@ -1,0 +1,22 @@
+{
+  "total_chars": 4456,
+  "in_meta": 4419,
+  "orphan_filled": 37,
+  "duzi": 546,
+  "compose": 3873,
+  "with_grid": 526,
+  "with_radical": 3637,
+  "with_axis": 96,
+  "radicals": 78,
+  "axis_entries": 96,
+  "concept_pos_entries": 533,
+  "char_bushou_entries": 3637,
+  "phase_dist": {
+    "none": 31,
+    "生": 16,
+    "住": 12,
+    "異": 16,
+    "滅": 17,
+    "中": 4
+  }
+}

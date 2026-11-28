@@ -1,0 +1,704 @@
+{
+ "序": {
+  "世代": [
+   {
+    "coord": "世",
+    "num": null,
+    "phase": null,
+    "char": "世",
+    "basis": "三十年為一世"
+   }
+  ],
+  "次第": [
+   {
+    "coord": "番",
+    "num": null,
+    "phase": null,
+    "char": "番",
+    "basis": "更替之次"
+   },
+   {
+    "coord": "孟",
+    "num": 1,
+    "phase": "生",
+    "char": "孟",
+    "basis": "長"
+   },
+   {
+    "coord": "初",
+    "num": 1,
+    "phase": "生",
+    "char": "初",
+    "basis": "始"
+   },
+   {
+    "coord": "始",
+    "num": 1,
+    "phase": "生",
+    "char": "始",
+    "basis": "初"
+   },
+   {
+    "coord": "首",
+    "num": 1,
+    "phase": "生",
+    "char": "首",
+    "basis": "始"
+   },
+   {
+    "coord": "伯",
+    "num": 1,
+    "phase": "生",
+    "char": "伯",
+    "basis": "長"
+   },
+   {
+    "coord": "仲",
+    "num": 2,
+    "phase": "住",
+    "char": "仲",
+    "basis": "次"
+   },
+   {
+    "coord": "叔",
+    "num": 3,
+    "phase": "異",
+    "char": "叔",
+    "basis": "少"
+   },
+   {
+    "coord": "季",
+    "num": 4,
+    "phase": "滅",
+    "char": "季",
+    "basis": "幼"
+   },
+   {
+    "coord": "尾",
+    "num": 4,
+    "phase": "滅",
+    "char": "尾",
+    "basis": "終"
+   },
+   {
+    "coord": "終",
+    "num": 4,
+    "phase": "滅",
+    "char": "終",
+    "basis": "末"
+   }
+  ]
+ },
+ "時": {
+  "地支": [
+   {
+    "coord": "子",
+    "num": 1,
+    "phase": "滅",
+    "char": "子",
+    "basis": "仲冬·十一月"
+   },
+   {
+    "coord": "丑",
+    "num": 2,
+    "phase": "滅",
+    "char": "丑",
+    "basis": "季冬·十二月"
+   },
+   {
+    "coord": "寅",
+    "num": 3,
+    "phase": "生",
+    "char": "寅",
+    "basis": "孟春·正月"
+   },
+   {
+    "coord": "卯",
+    "num": 4,
+    "phase": "生",
+    "char": "卯",
+    "basis": "仲春·二月"
+   },
+   {
+    "coord": "辰",
+    "num": 5,
+    "phase": "生",
+    "char": "辰",
+    "basis": "季春·三月"
+   },
+   {
+    "coord": "巳",
+    "num": 6,
+    "phase": "住",
+    "char": "巳",
+    "basis": "孟夏·四月"
+   },
+   {
+    "coord": "午",
+    "num": 7,
+    "phase": "住",
+    "char": "午",
+    "basis": "仲夏·五月"
+   },
+   {
+    "coord": "未",
+    "num": 8,
+    "phase": "住",
+    "char": "未",
+    "basis": "季夏·六月"
+   },
+   {
+    "coord": "申",
+    "num": 9,
+    "phase": "異",
+    "char": "申",
+    "basis": "孟秋·七月"
+   },
+   {
+    "coord": "酉",
+    "num": 10,
+    "phase": "異",
+    "char": "酉",
+    "basis": "仲秋·八月"
+   },
+   {
+    "coord": "戌",
+    "num": 11,
+    "phase": "異",
+    "char": "戌",
+    "basis": "季秋·九月"
+   },
+   {
+    "coord": "亥",
+    "num": 12,
+    "phase": "滅",
+    "char": "亥",
+    "basis": "孟冬·十月"
+   }
+  ],
+  "天干": [
+   {
+    "coord": "甲",
+    "num": 1,
+    "phase": "生",
+    "char": "甲",
+    "basis": "五行木·陽"
+   },
+   {
+    "coord": "乙",
+    "num": 2,
+    "phase": "生",
+    "char": "乙",
+    "basis": "五行木·陰"
+   },
+   {
+    "coord": "丙",
+    "num": 3,
+    "phase": "住",
+    "char": "丙",
+    "basis": "五行火·陽"
+   },
+   {
+    "coord": "丁",
+    "num": 4,
+    "phase": "住",
+    "char": "丁",
+    "basis": "五行火·陰"
+   },
+   {
+    "coord": "戊",
+    "num": 5,
+    "phase": "中",
+    "char": "戊",
+    "basis": "五行土·陽"
+   },
+   {
+    "coord": "己",
+    "num": 6,
+    "phase": "中",
+    "char": "己",
+    "basis": "五行土·陰"
+   },
+   {
+    "coord": "庚",
+    "num": 7,
+    "phase": "異",
+    "char": "庚",
+    "basis": "五行金·陽"
+   },
+   {
+    "coord": "辛",
+    "num": 8,
+    "phase": "異",
+    "char": "辛",
+    "basis": "五行金·陰"
+   },
+   {
+    "coord": "壬",
+    "num": 9,
+    "phase": "滅",
+    "char": "壬",
+    "basis": "五行水·陽"
+   },
+   {
+    "coord": "癸",
+    "num": 10,
+    "phase": "滅",
+    "char": "癸",
+    "basis": "五行水·陰"
+   }
+  ],
+  "季節": [
+   {
+    "coord": "春",
+    "num": 1,
+    "phase": "生",
+    "char": "春",
+    "basis": "萬物始生"
+   },
+   {
+    "coord": "夏",
+    "num": 2,
+    "phase": "住",
+    "char": "夏",
+    "basis": "萬物盛長"
+   },
+   {
+    "coord": "秋",
+    "num": 3,
+    "phase": "異",
+    "char": "秋",
+    "basis": "萬物收斂"
+   },
+   {
+    "coord": "冬",
+    "num": 4,
+    "phase": "滅",
+    "char": "冬",
+    "basis": "萬物藏伏"
+   }
+  ],
+  "時段": [
+   {
+    "coord": "朝",
+    "num": 1,
+    "phase": "生",
+    "char": "朝",
+    "basis": "日始出"
+   },
+   {
+    "coord": "晝",
+    "num": 2,
+    "phase": "住",
+    "char": "晝",
+    "basis": "日正中"
+   },
+   {
+    "coord": "夕",
+    "num": 3,
+    "phase": "異",
+    "char": "夕",
+    "basis": "日西斜"
+   },
+   {
+    "coord": "夜",
+    "num": 4,
+    "phase": "滅",
+    "char": "夜",
+    "basis": "日入後"
+   }
+  ]
+ },
+ "極": {
+  "極性": [
+   {
+    "coord": "反",
+    "num": -1,
+    "phase": null,
+    "char": "反",
+    "basis": "軸之反向"
+   },
+   {
+    "coord": "正",
+    "num": 1,
+    "phase": null,
+    "char": "正",
+    "basis": "軸之正向"
+   }
+  ]
+ },
+ "空": {
+  "方位": [
+   {
+    "coord": "間",
+    "num": 0,
+    "phase": null,
+    "char": "間",
+    "basis": "兩者之中"
+   },
+   {
+    "coord": "央",
+    "num": 0,
+    "phase": "中",
+    "char": "央",
+    "basis": "中心"
+   },
+   {
+    "coord": "中",
+    "num": 0,
+    "phase": "中",
+    "char": "中",
+    "basis": "四方之樞·土"
+   },
+   {
+    "coord": "東",
+    "num": 1,
+    "phase": "生",
+    "char": "東",
+    "basis": "日出處·木"
+   },
+   {
+    "coord": "南",
+    "num": 2,
+    "phase": "住",
+    "char": "南",
+    "basis": "日正處·火"
+   },
+   {
+    "coord": "西",
+    "num": 3,
+    "phase": "異",
+    "char": "西",
+    "basis": "日入處·金"
+   },
+   {
+    "coord": "北",
+    "num": 4,
+    "phase": "滅",
+    "char": "北",
+    "basis": "日隱處·水"
+   },
+   {
+    "coord": "左",
+    "num": 5,
+    "phase": null,
+    "char": "左",
+    "basis": "東側·陽"
+   },
+   {
+    "coord": "右",
+    "num": 6,
+    "phase": null,
+    "char": "右",
+    "basis": "西側·陰"
+   },
+   {
+    "coord": "上",
+    "num": 7,
+    "phase": null,
+    "char": "上",
+    "basis": "高處"
+   },
+   {
+    "coord": "下",
+    "num": 8,
+    "phase": null,
+    "char": "下",
+    "basis": "低處"
+   },
+   {
+    "coord": "前",
+    "num": 9,
+    "phase": null,
+    "char": "前",
+    "basis": "向處"
+   },
+   {
+    "coord": "後",
+    "num": 10,
+    "phase": null,
+    "char": "後",
+    "basis": "背處"
+   },
+   {
+    "coord": "內",
+    "num": 11,
+    "phase": null,
+    "char": "內",
+    "basis": "裡"
+   },
+   {
+    "coord": "外",
+    "num": 12,
+    "phase": null,
+    "char": "外",
+    "basis": "表"
+   },
+   {
+    "coord": "旁",
+    "num": 13,
+    "phase": null,
+    "char": "旁",
+    "basis": "側近"
+   },
+   {
+    "coord": "側",
+    "num": 14,
+    "phase": null,
+    "char": "側",
+    "basis": "偏旁"
+   },
+   {
+    "coord": "傍",
+    "num": 15,
+    "phase": null,
+    "char": "傍",
+    "basis": "依附於側"
+   },
+   {
+    "coord": "邊",
+    "num": 16,
+    "phase": null,
+    "char": "邊",
+    "basis": "際之近"
+   },
+   {
+    "coord": "畔",
+    "num": 17,
+    "phase": null,
+    "char": "畔",
+    "basis": "田之界"
+   },
+   {
+    "coord": "隅",
+    "num": 18,
+    "phase": null,
+    "char": "隅",
+    "basis": "角"
+   },
+   {
+    "coord": "陬",
+    "num": 19,
+    "phase": null,
+    "char": "陬",
+    "basis": "山角"
+   },
+   {
+    "coord": "陲",
+    "num": 20,
+    "phase": null,
+    "char": "陲",
+    "basis": "邊垂"
+   },
+   {
+    "coord": "際",
+    "num": 21,
+    "phase": "異",
+    "char": "際",
+    "basis": "交界"
+   },
+   {
+    "coord": "涯",
+    "num": 22,
+    "phase": "異",
+    "char": "涯",
+    "basis": "水際"
+   },
+   {
+    "coord": "表",
+    "num": 23,
+    "phase": "異",
+    "char": "表",
+    "basis": "外"
+   },
+   {
+    "coord": "裏",
+    "num": 24,
+    "phase": "異",
+    "char": "裏",
+    "basis": "內"
+   },
+   {
+    "coord": "頂",
+    "num": 25,
+    "phase": "滅",
+    "char": "頂",
+    "basis": "上極"
+   },
+   {
+    "coord": "底",
+    "num": 26,
+    "phase": "滅",
+    "char": "底",
+    "basis": "下極"
+   },
+   {
+    "coord": "端",
+    "num": 27,
+    "phase": "滅",
+    "char": "端",
+    "basis": "兩極"
+   },
+   {
+    "coord": "末",
+    "num": 28,
+    "phase": "滅",
+    "char": "末",
+    "basis": "尾極"
+   },
+   {
+    "coord": "垠",
+    "num": 29,
+    "phase": "滅",
+    "char": "垠",
+    "basis": "無際之界"
+   }
+  ]
+ },
+ "量": {
+  "度量": [
+   {
+    "coord": "釐",
+    "num": 0,
+    "phase": null,
+    "char": "釐",
+    "basis": "分十之一"
+   },
+   {
+    "coord": "分",
+    "num": 0,
+    "phase": null,
+    "char": "分",
+    "basis": "寸之十之一"
+   },
+   {
+    "coord": "毫",
+    "num": 0,
+    "phase": null,
+    "char": "毫",
+    "basis": "釐十之一"
+   },
+   {
+    "coord": "寸",
+    "num": 1,
+    "phase": null,
+    "char": "寸",
+    "basis": "十分為寸"
+   },
+   {
+    "coord": "尺",
+    "num": 10,
+    "phase": null,
+    "char": "尺",
+    "basis": "十寸為尺"
+   },
+   {
+    "coord": "丈",
+    "num": 100,
+    "phase": null,
+    "char": "丈",
+    "basis": "十尺為丈"
+   },
+   {
+    "coord": "引",
+    "num": 1000,
+    "phase": null,
+    "char": "引",
+    "basis": "十丈為引"
+   }
+  ],
+  "數": [
+   {
+    "coord": "一",
+    "num": 1,
+    "phase": "生",
+    "char": "一",
+    "basis": "數之始"
+   },
+   {
+    "coord": "二",
+    "num": 2,
+    "phase": "生",
+    "char": "二",
+    "basis": null
+   },
+   {
+    "coord": "三",
+    "num": 3,
+    "phase": "生",
+    "char": "三",
+    "basis": "三才"
+   },
+   {
+    "coord": "四",
+    "num": 4,
+    "phase": "住",
+    "char": "四",
+    "basis": "四方"
+   },
+   {
+    "coord": "五",
+    "num": 5,
+    "phase": "住",
+    "char": "五",
+    "basis": "五行"
+   },
+   {
+    "coord": "六",
+    "num": 6,
+    "phase": "住",
+    "char": "六",
+    "basis": "六爻"
+   },
+   {
+    "coord": "七",
+    "num": 7,
+    "phase": "異",
+    "char": "七",
+    "basis": null
+   },
+   {
+    "coord": "八",
+    "num": 8,
+    "phase": "異",
+    "char": "八",
+    "basis": "八卦"
+   },
+   {
+    "coord": "九",
+    "num": 9,
+    "phase": "異",
+    "char": "九",
+    "basis": "數之極"
+   },
+   {
+    "coord": "十",
+    "num": 10,
+    "phase": "滅",
+    "char": "十",
+    "basis": "數之具·復歸於一"
+   },
+   {
+    "coord": "百",
+    "num": 100,
+    "phase": null,
+    "char": "百",
+    "basis": "十之十"
+   },
+   {
+    "coord": "千",
+    "num": 1000,
+    "phase": null,
+    "char": "千",
+    "basis": "十之百"
+   },
+   {
+    "coord": "萬",
+    "num": 10000,
+    "phase": null,
+    "char": "萬",
+    "basis": "十之千"
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ziyi-hanzi"
+version = "0.1.0"
+description = "字易 · 漢字三層坐標系：格位（256 碼）、分野（78 部）、座標（四軸）"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "CC-BY-NC-SA-4.0" }
+authors = [{ name = "微度小白", email = "xiaobai@leyuan.space" }]
+keywords = ["hanzi", "chinese", "characters", "semantics", "ontology", "ai"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Text Processing :: Linguistic",
+]
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp[cli]>=1.0"]
+
+[project.scripts]
+ziyi = "ziyi.cli:main"
+ziyi-mcp = "ziyi_mcp.server:main"
+
+[project.urls]
+Homepage = "https://leyuan.space/worldview/hanzi/"
+Article = "https://leyuan.space/worldview/hanzi/"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ziyi = ["../../data/*.json", "../../data/*.jsonl"]
